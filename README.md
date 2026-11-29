@@ -54,7 +54,7 @@ No build step or dependencies are needed.
 
 ## Credits
 
-- **Template:** Organica by [codewithsadee](https://www.twitter.com/codewithsadee). The original template is free to use and has no stated licence.
+- **Template:** Organica by Korivi Yaswanth. The original template is free to use and has no stated licence.
 - **Adapted by:** Yaswanth Infotech
 
 ## Licence
