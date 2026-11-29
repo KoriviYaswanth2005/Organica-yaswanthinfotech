@@ -1,54 +1,62 @@
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/organica)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/organica?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/organica?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/sgCSEk1XsCo?style=social)](https://youtu.be/sgCSEk1XsCo)
+# Yaswanth Infotech — Organica Organic Grocery eCommerce Website
 
-  <br />
-  <br />
+A fully responsive organic fruit and vegetable eCommerce website built by **Yaswanth Infotech** with HTML, CSS and JavaScript. It works on all devices and is used for learning and client demos.
 
-  <h2 align="center">Organica - eCommerce website</h2>
+## Preview
 
-  Organica is a fully responsive organic ecommerce website, <br />Responsive for all devices, build using HTML, CSS, and JavaScript.
+![Organica desktop preview](./readme-images/desktop.png "Desktop preview")
 
-  <a href="https://codewithsadee.github.io/organica/"><strong>➥ Live Demo</strong></a>
+## Pages
 
-</div>
+- **Home (`index.html`):** complete. Includes the "All Organic Products" hero, "Up To 50% Off" banner, trendy products, trusted partners, client feedback and newsletter sign-up.
+- **Product details (`product-details.html`):** complete.
+- **Shop, cart, checkout, blog, about, contact, wishlist and 404:** the HTML files exist but are currently empty. Their stylesheets are in `assets/css/`, so these pages can be built out next.
 
-<br />
+## Project structure
 
-### Demo Screeshots
-
-![Organica Desktop Demo](./readme-images/desktop.png "Desktop Demo")
-
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-### Run Locally
-
-To run **Organica** locally, run this command on your git bash:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/organica.git
+```
+.
+├── index.html           # Home page
+├── product-details.html # Product details page
+├── shop.html, cart.html, checkout.html, blog.html, about.html,
+│   contact.html, whishlist.html, 404.html   # Pages still to build
+├── assets/
+│   ├── css/             # Stylesheets, one per page plus main.css
+│   ├── images/          # Hero, product, testimonial and icon images
+│   └── js/
+│       └── script.js    # Front-end behaviour
+├── essential files/     # Design notes: style guide and page text
+├── favicon.svg
+├── readme-images/       # Screenshots used in this README
+└── README.md
 ```
 
-Windows:
+## Design reference
 
-```bash
-git clone https://github.com/codewithsadee/organica.git
-```
+`essential files/style-guide.md` lists the colour variables and fonts used on the site. `essential files/index.txt` holds the page text notes.
 
-### Contact
+## Run it locally
 
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
+No build step or dependencies are needed.
 
-### License
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KoriviYaswanth2005/Organica-yaswanthinfotech.git
+   cd Organica-yaswanthinfotech
+   ```
+2. Open `index.html` in a browser, or serve the folder with VS Code Live Server.
 
-This project is **free to use** and does not contains any license.
+## Customising
+
+- **Brand name and text:** edit the header, hero and footer in `index.html`. The page title currently reads "Sumani-Organica - Quality organic fruit & vegetables."
+- **Colours and fonts:** update the values listed in `essential files/style-guide.md`, then the matching values in `assets/css/`.
+- **Product images:** replace the files in `assets/images/` and update the matching `<img>` tags.
+
+## Credits
+
+- **Template:** Organica by [codewithsadee](https://www.twitter.com/codewithsadee). The original template is free to use and has no stated licence.
+- **Adapted by:** Yaswanth Infotech
+
+## Licence
+
+The original template does not state a licence. Confirm usage rights with the original author before publishing or using this site commercially. Changes made by Yaswanth Infotech are © Yaswanth Infotech. All rights reserved.
