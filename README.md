@@ -2,6 +2,10 @@
 
 A fully responsive organic fruit and vegetable eCommerce website built by **Yaswanth Infotech** with HTML, CSS and JavaScript. It works on all devices and is used for learning and client demos.
 
+## Live demo
+
+**[https://organica-yaswanthinfotech.vercel.app/](https://organica-yaswanthinfotech.vercel.app/)**
+
 ## Preview
 
 ![Organica desktop preview](./readme-images/desktop.png "Desktop preview")
